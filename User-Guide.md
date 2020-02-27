@@ -44,6 +44,11 @@ The following examples demonstrate using the default config and settings
 | `cur [currency_1] [currency_2]`         | 1 `[currency_1]` = ? `[currency_2]`<br/>1 `[currency_2]` = ? `[currency_1]` |      |
 | `cur [value] [currency_1] [currency_2]` | `[value]` `[currency_1]` = ? `[currency_2]`<br/>`[value]` `[currency_2]` = ? `[currency_1]` |      |
 
+## Copying Results
+
+* Press `⏎` or `⌘-C` on converted item to copy value
+* Press `⌥-⏎` on converted item to copy value along correspond symbol
+
 ## Setting & Help Methods
 
 | Keyword    | Description                                              | Demo |
