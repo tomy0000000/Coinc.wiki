@@ -2,6 +2,9 @@
 
 - [Conversion Method](#conversion-method)
 - [Query](#query)
+    - [Introduction](#introduction)
+    - [Usage](#usage)
+- [Copying Results](#copying-results)
 - [Setting & Help Methods](#setting--help-methods)
 
 <!-- /MarkdownTOC -->
@@ -10,12 +13,10 @@
 
 There are currently 4 methods to trigger Coon's main conversion interface, only the first method gives you hint for setting and help method along with other alfred results
 
-| Method                                                                     | Demo |
-| -------------------------------------------------------------------------- | ---- |
-| In Alfred, type the keyword `cur` along with query                         |      |
-| In Alfred, type the keyword `coon` then press `⏎`                          |      |
-| In Alfred, type the query then choose the fallback search (Setup required) |      |
-| Press the Hotkey (Default is `⌥-C`, but you can change it)                 |      |
+* In Alfred, type the keyword `cur` along with query
+* In Alfred, type the keyword `coon` then press `⏎`
+* In Alfred, type the query then choose the fallback search (Setup required)
+* Press the Hotkey (Default is `⌥-C`, but you can change it)
 
 ## Query
 
@@ -24,7 +25,7 @@ There are currently 4 methods to trigger Coon's main conversion interface, only 
 Query is compose of two arguments
 
 * `[value]`: must be a decimal number, commas (`,`) will be ignored
-* `[currency]`: can be either code (USD, JPY,...) or alias ($, ¥,...), for alias mapping, see [Currencies](./Currencies.md)
+* `[currency]`: can be either code (USD, JPY,...) or alias ($, ¥,...), for alias mapping, see [Currencies](../Currencies)
 
 Query is position-insensitive, besides the `cur` keyword, arguments in the following methods can be typed in any order. Namely, the following query all yields the same results:
 
