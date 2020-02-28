@@ -1,3 +1,9 @@
+## Prerequisite
+
+* Any macOS which has built-in Python 2.7
+  * That normally referred to macOS 10.6+, but things will likely change after Catalina (10.15)
+* Alfred 3+ with Powerpack
+
 ## Installation
 
 * Head over to [Releases](https://github.com/tomy0000000/Coon/releases), download the latest version
