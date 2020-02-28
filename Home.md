@@ -2,4 +2,4 @@
 
 Welcome to the Coon wiki!
 
-For a list of support currencies, see [Currenies](./Currenies)
+For a list of support currencies, see [Currencies](./Currencies)
