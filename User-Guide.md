@@ -10,14 +10,16 @@
 
 There are currently 4 methods to trigger Coon's main conversion interface, only the first method gives you hint for setting and help method along with other alfred results
 
-| Method                                                       | Demo |
-| ------------------------------------------------------------ | ---- |
-| In Alfred, type the keyword `cur` along with query           |      |
-| In Alfred, type the keyword `coon` then press `⏎`            |      |
+| Method                                                                     | Demo |
+| -------------------------------------------------------------------------- | ---- |
+| In Alfred, type the keyword `cur` along with query                         |      |
+| In Alfred, type the keyword `coon` then press `⏎`                          |      |
 | In Alfred, type the query then choose the fallback search (Setup required) |      |
-| Press the Hotkey (Default is `⌥-C`, but you can change it)   |      |
+| Press the Hotkey (Default is `⌥-C`, but you can change it)                 |      |
 
 ## Query
+
+### Introduction
 
 Query is compose of two arguments
 
@@ -33,16 +35,28 @@ Query is position-insensitive, besides the `cur` keyword, arguments in the follo
 * `cur GBP CAD 5`
 * `cur CAD GBP 5`
 
-The following examples demonstrate using the default config and settings
+### Usage
 
-| Query                                   | Results                                                      | Demo |
-| --------------------------------------- | ------------------------------------------------------------ | ---- |
-| `cur`                                   | `ORIENTATION` = `DEFAULT`:<br />1 `[favs]` = ? `[base]`<br/>1 `[base]` = ? `[favs]`<br/>`ORIENTATION` = `FROM_FAV`<br />1 `[favs]` = ? `[base]`<br />`ORIENTATION` = `TO_FAV`<br />1 `[base]` = ? `[favs]` |      |
-| `cur [value]`                           | `ORIENTATION` = `DEFAULT`:<br />`[value]` `[favs]` = ? `[base]`<br/>`[value]` `[base]` = ? `[favs]`<br/>`ORIENTATION` = `FROM_FAV`<br />`[value]` `[favs]` = ? `[base]`<br />`ORIENTATION` = `TO_FAV`<br />`[value]` `[base]` = ? `[favs]` |      |
-| `cur [currency]`                        | 1 `[currency]` = ? `[base]`<br/>1 `[base]` = ? `[currency]`  |      |
-| `cur [value] [currency]`                | `[value]` `[currency]` = ? `[base]`<br/>`[value]` `[base]` = ? `[currency]` |      |
-| `cur [currency_1] [currency_2]`         | 1 `[currency_1]` = ? `[currency_2]`<br/>1 `[currency_2]` = ? `[currency_1]` |      |
-| `cur [value] [currency_1] [currency_2]` | `[value]` `[currency_1]` = ? `[currency_2]`<br/>`[value]` `[currency_2]` = ? `[currency_1]` |      |
+* `cur`: Convert between all favorite currencies and base currency with 1 unit based on `ORIENTATION` config
+
+| `FROM_FAV`                                                   | `DEFAULT`                                                    | `TO_FAV`                                                     |
+| ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
+| ![cur-FROM_FAV](https://github.com/tomy0000000/Coon/blob/master/assets/cur-FROM_FAV.png) | ![cur-DEFAULT](https://github.com/tomy0000000/Coon/blob/master/assets/cur-DEFAULT.png) | ![cur-TO_FAV](https://github.com/tomy0000000/Coon/blob/master/assets/cur-TO_FAV.png) |
+
+* `cur [value]`: Convert between all favorite currencies and base currency with [value] unit based on `ORIENTATION` config
+
+| `FROM_FAV`                                                   | `DEFAULT`                                                    | `TO_FAV`                                                     |
+| ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
+| ![cur 5-FROM_FAV](https://github.com/tomy0000000/Coon/blob/master/assets/cur%205-FROM_FAV.png) | ![cur 5-DEFAULT](https://github.com/tomy0000000/Coon/blob/master/assets/cur%205-DEFAULT.png) | ![cur 5-TO_FAV](https://github.com/tomy0000000/Coon/blob/master/assets/cur%205-TO_FAV.png) |
+
+* `cur [currency]`: Convert between [currency] and base currency with 1 unit
+  ![cur TWD](https://github.com/tomy0000000/Coon/blob/master/assets/cur%20TWD.png)
+* `cur [value] [currency]`: Convert between [currency] and base currency with [value] unit
+  ![cur 5 TWD](https://github.com/tomy0000000/Coon/blob/master/assets/cur%205%20TWD.png)
+* `cur [currency_1] [currency_2]`: Convert between [currency_1] and [currency_2] with 1 unit
+  ![cur TWD HKD](https://github.com/tomy0000000/Coon/blob/master/assets/cur%20TWD%20HKD.png)
+* `cur [value] [currency_1] [currency_2]`: Convert between [currency_1] and [currency_2] with [value] unit
+  ![cur 5 TWD HKD](https://github.com/tomy0000000/Coon/blob/master/assets/cur%205%20TWD%20HKD.png)
 
 ## Copying Results
 
@@ -51,10 +65,9 @@ The following examples demonstrate using the default config and settings
 
 ## Setting & Help Methods
 
-| Keyword    | Description                                              | Demo |
-| ---------- | -------------------------------------------------------- | ---- |
-| `cur-add`  | Add a new currency to favorite list                      |      |
-| `cur-rm`   | Remove a currency from favorite list                     |      |
-| `cur-arr`  | Arrange orders of the favorite list                      |      |
-| `cur-ref`  | Refresh Currency List & Rates                            |      |
-| `cur-help` | Show a list of example usage or opens up this repository |      |
+* `cur-add`: Add a new currency to favorite list
+* `cur-rm`: Remove a currency from favorite list
+* `cur-arr`: Arrange orders of the favorite list
+![cur-arr](https://github.com/tomy0000000/Coon/blob/master/assets/cur-arr.gif)
+* `cur-ref`: Refresh Currency List & Rates
+* `cur-help`: Show a list of example usage or opens up this repository
