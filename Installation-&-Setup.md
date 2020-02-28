@@ -15,7 +15,7 @@
 
 | Type     | Name          | Function                                                     | Default                        |
 | -------- | ------------- | ------------------------------------------------------------ | ------------------------------ |
-| Config   | `APP_ID`      | Credentials to aquire currencies rates, can be obtain at [Open Exchange Rates](https://openexchangerates.org/) for free by sign up an account. (Don't worry, you can delete the account if you change your mind) |                                |
+| Config   | `APP_ID`      | Credentials to aquire currencies rates, can be obtain at [Open Exchange Rates](https://openexchangerates.org) for free by sign up an account. (Don't worry, you can delete the account if you change your mind) |                                |
 | Config   | `BASE`        | Your primary, daily-use currency                             | `USD`                          |
 | Config   | `EXPIRE`      | Threshold to trigger rates update in seconds                 | `300`                          |
 | Config   | `ORIENTATION` | `DEFAULT`: Show results of both directions<br />`TO_FAV`: Show only base to favorites results<br />`FROM_FAV`: Show only favorites to base results | `DEFAULT`                      |
