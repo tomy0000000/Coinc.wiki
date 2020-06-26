@@ -11,7 +11,7 @@
 * Auto-Update of workflow is enabled by default, but can be toggle by sending query
   * `cur workflow:autoupdate` for enabling Auto-Update
   * `cur workflow:noautoupdate` for disabling Auto-Update
-* Setup your `APP_ID` following the [instructions](###Config & Settings), otherwise this workflow won't be able to fetch rates.
+* Setup your `APP_ID` following the [instructions](##Config & Settings), otherwise this workflow won't be able to fetch rates.
 
 ## Config & Settings
 
