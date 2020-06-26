@@ -1,4 +1,3 @@
-<img src="https://github.com/tomy0000000/Coon/blob/master/src/icon.png" width="200" height="200">
+<img src="https://github.com/tomy0000000/Coinc/blob/master/src/icon.png" width="200" height="200">
 
-
-Welcome to the Coon wiki!
+Welcome to the Coinc wiki!
