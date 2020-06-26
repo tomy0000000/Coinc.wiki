@@ -6,8 +6,8 @@
 
 ## Installation
 
-* Head over to [Releases](https://github.com/tomy0000000/Coon/releases), download the latest version
-* Double-click on `Coon.alfredworkflow` to install
+* Head over to [Releases](https://github.com/tomy0000000/Coinc/releases), download the latest version
+* Double-click on `Coinc.alfredworkflow` to install
 * Auto-Update of workflow is enabled by default, but can be toggle by sending query
   * `cur workflow:autoupdate` for enabling Auto-Update
   * `cur workflow:noautoupdate` for disabling Auto-Update
@@ -16,7 +16,7 @@
 ## Config & Settings
 
 * Config can be set in [workflow environment variables sheet](https://www.alfredapp.com/help/workflows/advanced/variables/#environment), by pressing `[x]` icon in Alfred Preferences 
-* Settings is a json file located at `~/Library/Application Support/Alfred/Workflow Data/tech.tomy.coon`, sending query `cur workflow:opendata` in Alfred will take you diractly to that diractory
+* Settings is a json file located at `~/Library/Application Support/Alfred/Workflow Data/tech.tomy.coinc`, sending query `cur workflow:opendata` in Alfred will take you diractly to that diractory
 * It is highly recoommanded to edit `Settings` (only `favorites` for now) by using the Setting Method instead of touching the json file to prevent any errors.
 
 | Type     | Name          | Function                                                     | Default                        |
@@ -32,8 +32,8 @@
 
 * To use fallback serach, you need to add it in `Alfred -> Features -> Default Results -> Fallbacks -> Setup fallback results`
 
-![fallback-search](https://github.com/tomy0000000/Coon/blob/master/assets/fallback-search.gif)
+![fallback-search](https://github.com/tomy0000000/Coinc/blob/master/assets/fallback-search.gif)
 
 * To modify/remove hotkey, double-click on the keyword workflow object
 
-![hotkey](https://github.com/tomy0000000/Coon/blob/master/assets/hotkey.gif)
+![hotkey](https://github.com/tomy0000000/Coinc/blob/master/assets/hotkey.gif)
