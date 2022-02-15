@@ -1,11 +1,17 @@
 ## Prerequisite
 
-* Any macOS which has built-in Python 2.7
-  * That normally referred to macOS 10.6+, but things will likely change after Catalina (10.15)
+* Python 3 installed by Homebrew
+  * For advanced user, you can manually change the python3 executable used, but I can't guarantee everything to work as expected
 * Alfred 3+ with Powerpack
 
 ## Installation
 
+* Install Homebrew following the [official guide](https://brew.sh/)
+* Install Python 3 with Homebrew
+  ```shell
+  brew install python
+  ```
+  * Normally, any Python 3 should work, open an issue and detail your macOS, Alfred, Python Version if you bump into any problem
 * Head over to [Releases](https://github.com/tomy0000000/Coinc/releases), download the latest version
 * Double-click on `Coinc.alfredworkflow` to install
 * Auto-Update of workflow is enabled by default, but can be toggle by sending query
@@ -21,7 +27,7 @@
 
 | Type     | Name          | Function                                                     | Default                        |
 | -------- | ------------- | ------------------------------------------------------------ | ------------------------------ |
-| Config   | `APP_ID`      | Credentials to aquire currencies rates, can be obtain at [Open Exchange Rates](https://openexchangerates.org) for free by sign up an account. (Don't worry, you can delete the account if you change your mind) |                                |
+| Config   | `APP_ID`      | Credentials to acquire currencies rates, can be obtain at [Open Exchange Rates](https://openexchangerates.org) for free by sign up an account. (Don't worry, you can delete the account if you change your mind) |                                |
 | Config   | `BASE`        | Your primary, daily-use currency                             | `USD`                          |
 | Config   | `EXPIRE`      | Threshold to trigger rates update in seconds                 | `300`                          |
 | Config   | `ORIENTATION` | `DEFAULT`: Show results of both directions<br />`TO_FAV`: Show only base to favorites results<br />`FROM_FAV`: Show only favorites to base results | `DEFAULT`                      |
@@ -30,7 +36,7 @@
 
 ## Other Setup
 
-* To use fallback serach, you need to add it in `Alfred -> Features -> Default Results -> Fallbacks -> Setup fallback results`
+* To use fallback search, you need to add it in `Alfred -> Features -> Default Results -> Fallbacks -> Setup fallback results`
 
 ![fallback-search](https://github.com/tomy0000000/Coinc/blob/master/assets/fallback-search.gif)
 
