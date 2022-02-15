@@ -20,4 +20,3 @@ Normally, any Python 3 should work
 
 * For advanced user, you can manually change the python3 executable used, but I can't guarantee everything to work as expected
 * Try a clean reinstall of the workflow and python if it failed. Open an issue and detail your macOS, Alfred, Python version if you still can't make it to work, and I'll see if I can help ASAP
-* If you like my work, consider buy me a coffee by pressing the ❤️ Sponsor button on the top
