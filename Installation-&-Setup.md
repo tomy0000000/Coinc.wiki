@@ -38,8 +38,8 @@
 
 * To use fallback search, you need to add it in `Alfred -> Features -> Default Results -> Fallbacks -> Setup fallback results`
 
-![fallback-search](https://github.com/tomy0000000/Coinc/blob/master/assets/fallback-search.gif)
+![fallback-search](https://github.com/tomy0000000/Coinc/blob/main/assets/fallback-search.gif)
 
 * To modify/remove hotkey, double-click on the keyword workflow object
 
-![hotkey](https://github.com/tomy0000000/Coinc/blob/master/assets/hotkey.gif)
+![hotkey](https://github.com/tomy0000000/Coinc/blob/main/assets/hotkey.gif)
