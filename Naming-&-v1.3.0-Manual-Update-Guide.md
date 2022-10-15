@@ -26,4 +26,4 @@ If you have a long list of favorites currencies list and prefer not to reinstall
 * Place `settings.json` under  `tech.tomy.coinc` directory
 * Open Alfred Preference > Workflows, right click on `Conic`, choose `Edit Details`
 * Change Bundle Id to `tech.tomy.coinc` if it's not
-* Quit and relaunch Alfred, everythin should works now
+* Quit and relaunch Alfred, everything should works now
