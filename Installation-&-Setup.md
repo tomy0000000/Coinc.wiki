@@ -3,8 +3,8 @@
 - Alfred 3+ with Powerpack
 - Version 2.0.0+: Require Python 3
   - If you're running macOS 12.2 or older, you can keep using [v1.3.1](https://github.com/tomy0000000/Coinc/releases/tag/1.3.1)
-- Version 3.0.0+: Require Alfred 5
-  - If you're running Alfred 4 or older, you can keep using [v2.1.0](https://github.com/tomy0000000/Coinc/releases/tag/2.1.0)
+- Version 3.0.0+: Require Alfred 5 + Python 3.10
+  - If you're running Alfred 4 or older, you can keep using [v2.0.0](https://github.com/tomy0000000/Coinc/releases/tag/2.0.0)
 
 ## Installation
 
