@@ -2,6 +2,8 @@ This is a list of support currencies cloned in December 2022 just for reference.
 
 If you'd like to add/fix symbols or icons, issues or pull requests are appreciated.
 
+## Supported
+
 | **Code**       | **Type**    | **Name**                               | **Icon** | **Symbol** | **Alias** |
 | -------------- | ----------- | -------------------------------------- | -------- | ---------- | --------- |
 | **AED**        | Fiat        | United Arab Emirates Dirham            | ✅        | د.إ        |           |
