@@ -1,8 +1,6 @@
-This is a list of support currencies cloned in February, 2020 just for reference. Feel Free to use `⌘-F` to search in this page. For Newest support currencies, please visit [Documentation of Open Exchange Rates](https://docs.openexchangerates.org/docs/supported-currencies).
+This is a list of support currencies cloned in December 2022 just for reference. Feel Free to use `⌘-F` to search on this page. For the Newest support currencies, please use your APP ID to check if your interest currency is provided in the [API Endpoint](https://openexchangerates.org/api/latest.json?show_alternative=true&app_id=).
 
-Please Note that Estonian Kroon (EEK) and Maltese Lira (MTL) is listed in Documentation of Open Exchange Rates, but did not actually provided for some reason.
-
-If you'd like to add/fix symbol or icon, issues or pull requests are appriciated.
+If you'd like to add/fix symbols or icons, issues or pull requests are appreciated.
 
 | **Code**       | **Type**    | **Name**                               | **Icon** | **Symbol** | **Alias** |
 | -------------- | ----------- | -------------------------------------- | -------- | ---------- | --------- |
@@ -52,17 +50,13 @@ If you'd like to add/fix symbol or icon, issues or pull requests are appriciated
 | **DOGE**       | Crypto      | DogeCoin                               | ✅        | Ð          | Ð         |
 | **DOP**        | Fiat        | Dominican Peso                         | ✅        | $          |           |
 | **DZD**        | Fiat        | Algerian Dinar                         | ✅        | د.ج        |           |
-| **EAC**        | Crypto      | EarthCoin                              | ✅        |            |           |
 | **EGP**        | Fiat        | Egyptian Pound                         | ✅        | £          |           |
-| **EMC**        | Crypto      | Emercoin                               | ✅        |            |           |
 | **ERN**        | Fiat        | Eritrean Nakfa                         | ✅        | Nfk        |           |
 | **ETB**        | Fiat        | Ethiopian Birr                         | ✅        |            |           |
 | **ETH**        | Crypto      | Ethereum                               | ✅        |            |           |
 | **EUR**        | Fiat        | Euro                                   | ✅        | €          | €         |
-| **FCT**        | Crypto      | Factom                                 | ✅        |            |           |
 | **FJD**        | Fiat        | Fijian Dollar                          | ✅        | $          |           |
 | **FKP**        | Fiat        | Falkland Islands Pound                 | ✅        | £          |           |
-| **FTC**        | Crypto      | Feathercoin                            | ✅        |            |           |
 | **GBP**        | Fiat        | British Pound Sterling                 | ✅        | £          | £         |
 | **GEL**        | Fiat        | Georgian Lari                          | ✅        | ლ          | ლ         |
 | **GGP**        | Fiat        | Guernsey Pound                         | ✅        | £          |           |
@@ -112,7 +106,6 @@ If you'd like to add/fix symbol or icon, issues or pull requests are appriciated
 | **MMK**        | Fiat        | Myanma Kyat                            | ✅        | K          |           |
 | **MNT**        | Fiat        | Mongolian Tugrik                       | ✅        | ₮          | ₮         |
 | **MOP**        | Fiat        | Macanese Pataca                        | ✅        | P          |           |
-| **MRO**        | Alternative | Mauritanian Ouguiya (pre-2018)         | ✅        | UM         |           |
 | **MRU**        | Fiat        | Mauritanian Ouguiya                    | ✅        | UM         |           |
 | **MUR**        | Fiat        | Mauritian Rupee                        | ✅        | ₨          |           |
 | **MVR**        | Fiat        | Maldivian Rufiyaa                      | ✅        | ރ.         |           |
@@ -123,10 +116,8 @@ If you'd like to add/fix symbol or icon, issues or pull requests are appriciated
 | **NAD**        | Fiat        | Namibian Dollar                        | ✅        | $          |           |
 | **NGN**        | Fiat        | Nigerian Naira                         | ✅        | ₦          | ₦         |
 | **NIO**        | Fiat        | Nicaraguan Córdoba                     | ✅        | C$         | C$        |
-| **NMC**        | Crypto      | Namecoin                               | ✅        | ℕ          | ℕ         |
 | **NOK**        | Fiat        | Norwegian Krone                        | ✅        | kr         |           |
 | **NPR**        | Fiat        | Nepalese Rupee                         | ✅        | ₨          |           |
-| **NVC**        | Crypto      | NovaCoin                               | ❌        |            |           |
 | **NXT**        | Crypto      | Nxt                                    | ✅        | NXT        |           |
 | **NZD**        | Fiat        | New Zealand Dollar                     | ✅        | $          | NZ$       |
 | **OMR**        | Fiat        | Omani Rial                             | ✅        | ر.ع.       |           |
@@ -136,7 +127,6 @@ If you'd like to add/fix symbol or icon, issues or pull requests are appriciated
 | **PHP**        | Fiat        | Philippine Peso                        | ✅        | ₱          | ₱         |
 | **PKR**        | Fiat        | Pakistani Rupee                        | ✅        | ₨          |           |
 | **PLN**        | Fiat        | Polish Zloty                           | ✅        | zł         | zł        |
-| **PPC**        | Crypto      | Peercoin                               | ✅        | Ᵽ          | Ᵽ         |
 | **PYG**        | Fiat        | Paraguayan Guarani                     | ✅        | ₲          | ₲         |
 | **QAR**        | Fiat        | Qatari Rial                            | ✅        | ر.ق        |           |
 | **RON**        | Fiat        | Romanian Leu                           | ✅        | L          |           |
@@ -174,13 +164,11 @@ If you'd like to add/fix symbol or icon, issues or pull requests are appriciated
 | **USD**        | Fiat        | United States Dollar                   | ✅        | $          | $         |
 | **UYU**        | Fiat        | Uruguayan Peso                         | ✅        | $          |           |
 | **UZS**        | Fiat        | Uzbekistan Som                         | ✅        | лв         |           |
-| **VEF**        | Alternative | Venezuelan Bolívar Fuerte              | ✅        | Bs.F.      |           |
 | **VEF_BLKMKT** | Alternative | Venezuelan Bolívar (Black Market)      | ✅        | Bs.F.      |           |
 | **VEF_DICOM**  | Alternative | Venezuelan Bolívar (DICOM)             | ✅        | Bs.F.      |           |
 | **VEF_DIPRO**  | Alternative | Venezuelan Bolívar (DIPRO)             | ✅        | Bs.F.      |           |
 | **VES**        | Fiat        | Venezuelan Bolívar Soberano            | ✅        | Bs.S.      |           |
 | **VND**        | Fiat        | Vietnamese Dong                        | ✅        | ₫          | ₫         |
-| **VTC**        | Crypto      | VertCoin                               | ✅        | VTC        |           |
 | **VUV**        | Fiat        | Vanuatu Vatu                           | ✅        | Vt         |           |
 | **WST**        | Fiat        | Samoan Tala                            | ✅        | T          |           |
 | **XAF**        | Fiat        | CFA Franc BEAC                         | ✅        | ₣          |           |
@@ -192,9 +180,26 @@ If you'd like to add/fix symbol or icon, issues or pull requests are appriciated
 | **XOF**        | Fiat        | CFA Franc BCEAO                        | ✅        | CFA        |           |
 | **XPD**        | Trade       | Palladium Ounce                        | ❌        | XPD        |           |
 | **XPF**        | Fiat        | CFP Franc                              | ❌        | ₣          |           |
-| **XPM**        | Crypto      | Primecoin                              | ✅        | Ψ          | Ψ         |
 | **XPT**        | Trade       | Platinum Ounce                         | ❌        | XPT        |           |
 | **XRP**        | Crypto      | Ripple                                 | ✅        |            |           |
 | **YER**        | Fiat        | Yemeni Rial                            | ✅        | ﷼          |           |
 | **ZAR**        | Fiat        | South African Rand                     | ✅        | R          |           |
 | **ZMW**        | Fiat        | Zambian Kwacha                         | ✅        | ZK         |           |
+| **ZWL**        | Fiat        | Zimbabwean Dollar                      | ✅        | $          | Z$        |
+
+## Depricated
+
+| **Code** | **Type**    | **Name**                       | **Icon** | **Symbol** | **Alias** |
+| -------- | ----------- | ------------------------------ | -------- | ---------- | --------- |
+| **EAC**  | Crypto      | EarthCoin                      | ✅        |            |           |
+| **EMC**  | Crypto      | Emercoin                       | ✅        |            |           |
+| **FCT**  | Crypto      | Factom                         | ✅        |            |           |
+| **FTC**  | Crypto      | Feathercoin                    | ✅        |            |           |
+| **MRO**  | Alternative | Mauritanian Ouguiya (pre-2018) | ✅        | UM         |           |
+| **NMC**  | Crypto      | Namecoin                       | ✅        | ℕ          | ℕ         |
+| **NVC**  | Crypto      | NovaCoin                       | ❌        |            |           |
+| **PPC**  | Crypto      | Peercoin                       | ✅        | Ᵽ          | Ᵽ         |
+| **VTC**  | Crypto      | VertCoin                       | ✅        | VTC        |           |
+| **XPM**  | Crypto      | Primecoin                      | ✅        | Ψ          | Ψ         |
+| **VEF**  | Alternative | Venezuelan Bolívar Fuerte      | ✅        | Bs.F.      | ****      |
+
