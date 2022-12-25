@@ -26,9 +26,7 @@
 
 ## Configure
 
-- Setup the following config value in the workflow user configuration sheet. If you have trouble finding this, follow [this official guide](https://www.alfredapp.com/help/workflows/user-configuration/)
-
-- It is highly recommended to edit `Settings` (only `favorites` for now) using the Setting Method instead of touching the JSON file to prevent errors.
+Setup the following config value in the workflow user configuration sheet. If you have trouble finding this, follow [this official guide](https://www.alfredapp.com/help/workflows/user-configuration/)
 
 | Name                       | Function                                                     | Default   |
 | -------------------------- | ------------------------------------------------------------ | --------- |
