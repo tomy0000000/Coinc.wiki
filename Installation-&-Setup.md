@@ -38,13 +38,3 @@
 | Localization               | Localization for decimal separator, find one in [this ICU list](https://www.localeplanet.com/icu), normally looks like `{language}_{COUNTRY}` | `en_US`   |
 | Conversion direction       | In what ways would you like the conversion works             | `Both`    |
 | Precision                  | Round off position after decimal point                       | `3`       |
-
-## Other Setup
-
-- To use fallback search, you need to add it in `Alfred -> Features -> Default Results -> Fallbacks -> Setup fallback results`
-
-![fallback-search](https://github.com/tomy0000000/Coinc/blob/main/src/images/fallback-search.gif)
-
-- To modify/remove hotkey, double-click on the keyword workflow object
-
-![hotkey](https://github.com/tomy0000000/Coinc/blob/main/src/images/hotkey.gif)
