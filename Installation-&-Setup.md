@@ -63,13 +63,17 @@ Execute the `cur-index` command, Coinc will create a bunch of alias trigger that
 
 More often than not, different country has their notation for currency, and Coinc have you covered.
 
-![Customized currency bind]()
+Use `cur-alias <custom-alias> <currency-name-or-code>` to add a custom mapping
 
-![Customized currency unbind]()
+![Add alias](https://user-images.githubusercontent.com/23290356/218059184-9bf031cb-6709-4dd8-9f4e-3ca6e5820c72.gif)
+
+If you changed your mind, use `cur-unalias <custom-alias>` to remove the entry
 
 ### PopClip integration
 
 1. Install [PopClip](https://pilotmoon.com/popclip/) and the [Alfred extension](https://pilotmoon.com/popclip/extensions/page/Alfred)
 2. Configure [Fallback search](#fallback-search)
 
-![PopClip integration]()
+Combining with [Customized Trigger](#customized-trigger), you can achieve conversion without typing, like this
+
+![PopClip integration](https://user-images.githubusercontent.com/23290356/218060033-8784ad46-e347-45c7-82aa-3de62fd83792.gif)
