@@ -2,7 +2,11 @@ If you did not have Coinc installed before, you could do a fresh install followi
 
 # From v2 to v3
 
+The best way to upgrade to v3 is actually removing and installing from Alfred Gallery since it will do the heavy lifting for future updates, and it's more vulnerable to unexpected behavior.
 
+The old configuration is set with environment variables, and they have now been migrated to Alfred's user configuration sheet. You should see a beautiful form when installing to guide you through the setup process. If you bump into any problems, the [Wiki](https://github.com/tomy0000000/Coinc/wiki/Installation-&-Setup#configure) is always available.
+
+The behavior of Coinc should not be much different from older versions. However, I highly suggest you check out the [Optimize](https://github.com/tomy0000000/Coinc/wiki/Installation-&-Setup#optimize) section in the user guide to enhance your experience with Coinc.
 
 # From v1.3 to v2
 
