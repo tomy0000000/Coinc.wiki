@@ -189,7 +189,7 @@ If you'd like to add/fix symbols or icons, issues or pull requests are appreciat
 | **ZMW**        | Fiat        | Zambian Kwacha                         | ✅        | ZK         |           |
 | **ZWL**        | Fiat        | Zimbabwean Dollar                      | ✅        | $          | Z$        |
 
-## Depricated
+## Deprecated
 
 | **Code** | **Type**    | **Name**                       | **Icon** | **Symbol** | **Alias** |
 | -------- | ----------- | ------------------------------ | -------- | ---------- | --------- |
