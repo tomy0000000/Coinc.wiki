@@ -9,11 +9,11 @@
 
 <!-- /MarkdownTOC -->
 
-## Conversion Method
+## Overview
 
-There are currently 4 methods to trigger Coinc's main conversion interface, only the first method gives you hint for setting and help method along with other alfred results
+There are currently 4 methods to trigger Coinc's main conversion interface: 
 
-* In Alfred, type the keyword `cur` along with query
+* In Alfred, type the keyword `cur` along with query (Recommended, supports hints and settings)
 * In Alfred, type the keyword `coinc` then press `⏎`
 * In Alfred, type the query then choose the fallback search (Setup required)
 * Press the Hotkey (Default is `⌥-C`, but you can change it)
@@ -42,22 +42,30 @@ Query is position-insensitive, besides the `cur` keyword, arguments in the follo
 
 | `FROM_FAV`                                                   | `DEFAULT`                                                    | `TO_FAV`                                                     |
 | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| ![cur-FROM_FAV](https://github.com/tomy0000000/Coinc/blob/main/assets/cur-FROM_FAV.png) | ![cur-DEFAULT](https://github.com/tomy0000000/Coinc/blob/main/assets/cur-DEFAULT.png) | ![cur-TO_FAV](https://github.com/tomy0000000/Coinc/blob/main/assets/cur-TO_FAV.png) |
+| <img width="613" alt="cur-FROM_FAV" src="https://user-images.githubusercontent.com/23290356/218050019-e1c899ac-3e6b-4c68-ba12-0e0abc006ff2.png"> | <img width="613" alt="cur-DEFAULT" src="https://user-images.githubusercontent.com/23290356/218050134-89fd840d-a0a4-4f26-af20-f18c03cc2c1e.png"> | <img width="613" alt="cur-TO_FAV" src="https://user-images.githubusercontent.com/23290356/218050147-50e24e6f-d2ba-4b3a-8ba4-95c4b625d074.png"> |
 
 * `cur [value]`: Convert between all favorite currencies and base currency with [value] unit based on `ORIENTATION` config
 
 | `FROM_FAV`                                                   | `DEFAULT`                                                    | `TO_FAV`                                                     |
 | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| ![cur 5-FROM_FAV](https://github.com/tomy0000000/Coinc/blob/main/assets/cur%205-FROM_FAV.png) | ![cur 5-DEFAULT](https://github.com/tomy0000000/Coinc/blob/main/assets/cur%205-DEFAULT.png) | ![cur 5-TO_FAV](https://github.com/tomy0000000/Coinc/blob/main/assets/cur%205-TO_FAV.png) |
+| <img width="613" alt="cur 5-FROM_FAV" src="https://user-images.githubusercontent.com/23290356/218050292-ffebe523-557d-4d3a-bc76-8a263dfc47c9.png"> | <img width="613" alt="cur 5-DEFAULT" src="https://user-images.githubusercontent.com/23290356/218050313-8687e0bb-7c67-44f5-ab3d-e2fb20607bd4.png"> | <img width="613" alt="cur 5-TO_FAV" src="https://user-images.githubusercontent.com/23290356/218050325-793d578f-ff9f-4008-9ce1-645106d30513.png"> |
+
+
+
+
 
 * `cur [currency]`: Convert between [currency] and base currency with 1 unit
-  ![cur TWD](https://github.com/tomy0000000/Coinc/blob/main/assets/cur%20TWD.png)
+  
+  <img width="613" alt="cur TWD" src="https://user-images.githubusercontent.com/23290356/218050428-f06a97ba-1c65-456b-9fc8-6341e75d3af1.png">
 * `cur [value] [currency]`: Convert between [currency] and base currency with [value] unit
-  ![cur 5 TWD](https://github.com/tomy0000000/Coinc/blob/main/assets/cur%205%20TWD.png)
+  
+  <img width="613" alt="cur 5 TWD" src="https://user-images.githubusercontent.com/23290356/218050472-d612f37c-921e-4779-8971-f96a79d87391.png">
 * `cur [currency_1] [currency_2]`: Convert between [currency_1] and [currency_2] with 1 unit
-  ![cur TWD HKD](https://github.com/tomy0000000/Coinc/blob/main/assets/cur%20TWD%20HKD.png)
+  
+  <img width="613" alt="cur TWD HKD" src="https://user-images.githubusercontent.com/23290356/218050561-b1b089d4-c410-4dc0-af97-83c471be0100.png">
 * `cur [value] [currency_1] [currency_2]`: Convert between [currency_1] and [currency_2] with [value] unit
-  ![cur 5 TWD HKD](https://github.com/tomy0000000/Coinc/blob/main/assets/cur%205%20TWD%20HKD.png)
+  
+  <img width="613" alt="cur 5 TWD HKD" src="https://user-images.githubusercontent.com/23290356/218050570-1fc2018d-e9d6-4e2e-ba64-83ff2dbb72b9.png">
 
 ## Copying Results
 
@@ -66,9 +74,11 @@ Query is position-insensitive, besides the `cur` keyword, arguments in the follo
 
 ## Setting & Help Methods
 
+
 * `cur-add`: Add a new currency to favorite list
 * `cur-rm`: Remove a currency from favorite list
 * `cur-arr`: Arrange orders of the favorite list
-![cur-arr](https://github.com/tomy0000000/Coinc/blob/main/assets/cur-arr.gif)
-* `cur-ref`: Refresh Currency List & Rates
+![cur-arr](https://user-images.githubusercontent.com/23290356/218050673-c21a1ecc-c541-46ea-a8ea-de473fe5bb4e.gif)
+* `cur-ref`: Refresh Currency List & Rates (This happens automatically in the background, this is just a manual trigger)
+* `cur-alias` and `cur-unalias`: Setting custom trigger, see [Customized Trigger](https://github.com/tomy0000000/Coinc/wiki/Installation-&-Setup#customized-trigger-alias) for details
 * `cur-help`: Show a list of example usage or opens up this repository
