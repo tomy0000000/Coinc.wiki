@@ -74,11 +74,10 @@ Query is position-insensitive, besides the `cur` keyword, arguments in the follo
 
 ## Setting & Help Methods
 
-
 * `cur-add`: Add a new currency to favorite list
 * `cur-rm`: Remove a currency from favorite list
 * `cur-arr`: Arrange orders of the favorite list
 ![cur-arr](https://user-images.githubusercontent.com/23290356/218050673-c21a1ecc-c541-46ea-a8ea-de473fe5bb4e.gif)
 * `cur-ref`: Refresh Currency List & Rates (This happens automatically in the background, this is just a manual trigger)
-* `cur-alias` and `cur-unalias`: Setting custom trigger, see [Customized Trigger](https://github.com/tomy0000000/Coinc/wiki/Installation-&-Setup#customized-trigger-alias) for details
+* `cur-alias` and `cur-unalias`: Setting custom mapping between characters and currency, see [Customized Trigger](https://github.com/tomy0000000/Coinc/wiki/Installation-&-Setup#customized-trigger-alias) for details
 * `cur-help`: Show a list of example usage or opens up this repository
