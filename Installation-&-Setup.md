@@ -51,18 +51,14 @@ Configure Coinc as part of your default Alfred action. This can be helpful if yo
 
 Execute the `cur-index` command, Coinc will create a bunch of alias trigger that match the currency notation as you type
 
-
 https://user-images.githubusercontent.com/23290356/218032389-4cc5c292-9ca6-4a2e-8b55-fa8dcc2139b1.mov
-
-
-
 
 ### PopClip integration
 
 1. Install [PopClip](https://pilotmoon.com/popclip/) and the [Alfred extension](https://pilotmoon.com/popclip/extensions/page/Alfred)
 2. Configure [Fallback search](#fallback-search)
 
-![PopClip integration]()
+https://user-images.githubusercontent.com/23290356/218033195-9a9a3557-13ed-47ab-b42e-2de39f2b1abc.mov
 
 ### Customized Hotkey
 
