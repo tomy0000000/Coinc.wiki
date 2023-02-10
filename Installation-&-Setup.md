@@ -47,26 +47,19 @@ Configure Coinc as part of your default Alfred action. This can be helpful if yo
 
 ![Fallback search](https://github.com/tomy0000000/Coinc/raw/main/src/images/fallback-search.gif)
 
-### Customized Trigger
-
-Execute the `cur-index` command, Coinc will create a bunch of alias trigger that match the currency notation as you type
-
-https://user-images.githubusercontent.com/23290356/218032389-4cc5c292-9ca6-4a2e-8b55-fa8dcc2139b1.mov
-
-### PopClip integration
-
-1. Install [PopClip](https://pilotmoon.com/popclip/) and the [Alfred extension](https://pilotmoon.com/popclip/extensions/page/Alfred)
-2. Configure [Fallback search](#fallback-search)
-
-https://user-images.githubusercontent.com/23290356/218033195-9a9a3557-13ed-47ab-b42e-2de39f2b1abc.mov
-
 ### Customized Hotkey
 
 If you don't like the default `⌥-C` hotkey, you can change it by double click on the workflow object.
 
 ![Customized hotkey](https://github.com/tomy0000000/Coinc/blob/main/src/images/hotkey.gif)
 
-### Customized currency binding (Alias)
+### Symbols Trigger
+
+Execute the `cur-index` command, Coinc will create a bunch of alias trigger that match the currency symbols as you type
+
+![Symbols Trigger](https://user-images.githubusercontent.com/23290356/218035972-bb42c256-b51b-493c-96b8-f2c6594c1bbf.gif)
+
+### Customized Trigger (Alias)
 
 More often than not, different country has their notation for currency, and Coinc have you covered.
 
@@ -74,3 +67,9 @@ More often than not, different country has their notation for currency, and Coin
 
 ![Customized currency unbind]()
 
+### PopClip integration
+
+1. Install [PopClip](https://pilotmoon.com/popclip/) and the [Alfred extension](https://pilotmoon.com/popclip/extensions/page/Alfred)
+2. Configure [Fallback search](#fallback-search)
+
+![PopClip integration]()
