@@ -36,3 +36,45 @@ Setup the following config value in the workflow user configuration sheet. If yo
 | Localization               | Localization for decimal separator, find one in [this ICU list](https://www.localeplanet.com/icu), normally looks like `{language}_{COUNTRY}` | `en_US`   |
 | Conversion direction       | In what ways would you like the conversion works             | `Both`    |
 | Precision                  | Round off position after decimal point                       | `3`       |
+
+## Optimize
+
+This step is totally optional, but you might find some great examples to make Coinc best fit for you.
+
+### Fallback search
+
+Configure Coinc as part of your default Alfred action. This can be helpful if you often forget to type the `cur` prefix.
+
+![Fallback search](https://github.com/tomy0000000/Coinc/raw/main/src/images/fallback-search.gif)
+
+### Customized Trigger
+
+Execute the `cur-index` command, Coinc will create a bunch of alias trigger that match the currency notation as you type
+
+
+https://user-images.githubusercontent.com/23290356/218032389-4cc5c292-9ca6-4a2e-8b55-fa8dcc2139b1.mov
+
+
+
+
+### PopClip integration
+
+1. Install [PopClip](https://pilotmoon.com/popclip/) and the [Alfred extension](https://pilotmoon.com/popclip/extensions/page/Alfred)
+2. Configure [Fallback search](#fallback-search)
+
+![PopClip integration]()
+
+### Customized Hotkey
+
+If you don't like the default `⌥-C` hotkey, you can change it by double click on the workflow object.
+
+![Customized hotkey](https://github.com/tomy0000000/Coinc/blob/main/src/images/hotkey.gif)
+
+### Customized currency binding (Alias)
+
+More often than not, different country has their notation for currency, and Coinc have you covered.
+
+![Customized currency bind]()
+
+![Customized currency unbind]()
+
