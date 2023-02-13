@@ -9,8 +9,10 @@
 
 ### From Alfred Gallery (Suggested)
 
+Note: The workflow is still under review. Please install it from the GitHub release at the moment.
+
 1. Go to the [workflow page](https://alfred.app/workflows/tomy0000000/coinc/) and click `Install in Alfred`
-2. You're all set, continue to [configure](#Configure)
+2. You're all set. Continue to [configure](#Configure)
 
 ### Manual install from GitHub
 
