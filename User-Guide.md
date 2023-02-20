@@ -13,21 +13,21 @@
 
 There are currently 4 methods to trigger Coinc's main conversion interface: 
 
-* In Alfred, type the keyword `cur` along with query (Recommended, supports hints and settings)
-* In Alfred, type the keyword `coinc` then press `⏎`
-* In Alfred, type the query then choose the fallback search (Setup required)
-* Press the Hotkey (Default is `⌥-C`, but you can change it)
+* In Alfred, type the keyword `cur` along with the query (Recommended, supports hints and settings)
+* In Alfred, type the keyword `coinc`, then press `⏎`
+* In Alfred, type the query, then choose the fallback search (Setup required)
+* With Hotkey, follow [this guide](https://github.com/tomy0000000/Coinc/wiki/Installation-&-Setup#setting-hotkey) to set it up
 
 ## Query
 
 ### Introduction
 
-Query is compose of two arguments
+Query is compose of two arguments: 
 
 * `[value]`: must be a decimal number, commas (`,`) will be ignored
-* `[currency]`: can be either code (USD, JPY,...) or alias ($, ¥,...), for alias mapping, see [Currencies](../Currencies)
+* `[currency]`: can be either code (USD, JPY,...) or alias ($, ¥,...). For alias mapping, see [Currencies](../Currencies)
 
-Query is position-insensitive, besides the `cur` keyword, arguments in the following methods can be typed in any order. Namely, the following query all yields the same results:
+Queries are position-insensitive. Besides the `cur` keyword, arguments in the following methods can be typed in any order. Namely, the following queries all yield the same results:
 
 * `cur 5 GBP CAD`
 * `cur 5 CAD GBP`
@@ -69,13 +69,13 @@ Query is position-insensitive, besides the `cur` keyword, arguments in the follo
 
 ## Copying Results
 
-* Press `⏎` or `⌘-C` on converted item to copy value
+* Press `⏎` or `⌘-C` on the converted item to copy the value
 * Press `⌥-⏎` on converted item to copy value along correspond symbol
 
 ## Setting & Help Methods
 
-* `cur-add`: Add a new currency to favorite list
-* `cur-rm`: Remove a currency from favorite list
+* `cur-add`: Add a new currency to the favorite list
+* `cur-rm`: Remove a currency from the favorite list
 * `cur-arr`: Arrange orders of the favorite list
 ![cur-arr](https://user-images.githubusercontent.com/23290356/218050673-c21a1ecc-c541-46ea-a8ea-de473fe5bb4e.gif)
 * `cur-ref`: Refresh Currency List & Rates (This happens automatically in the background, this is just a manual trigger)
