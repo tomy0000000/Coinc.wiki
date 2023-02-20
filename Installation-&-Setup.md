@@ -49,9 +49,9 @@ Configure Coinc as part of your default Alfred action. This can be helpful if yo
 
 ![Fallback search](https://user-images.githubusercontent.com/23290356/218051660-bb874a9a-7069-4b66-9183-7e24b3bda46b.gif)
 
-### Customized Hotkey
+### Setting Hotkey
 
-If you don't like the default `⌥-C` hotkey, you can change it by double click on the workflow object.
+If you want to dispatch Coinc with a hotkey, you can set it up by double click on the workflow object.
 
 ![Customized hotkey](https://user-images.githubusercontent.com/23290356/218051695-f12f04eb-120b-4d2f-b054-1de1321b7ab5.gif)
 
