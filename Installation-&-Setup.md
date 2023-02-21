@@ -21,7 +21,7 @@ Note: The workflow is still under review. Please install it from the GitHub rele
     ```shell
     brew install python
     ```
-    - Or install with however you like. Make sure it's version 3.10 or later and the executable is available in `$PATH`
+    - Or install with however you like. Make sure it's version 3.9 or later and the executable is available in `$PATH`
     - If you have no idea what the previous lines mean, you should probably go with the [Alfred Gallery](#from-alfred-gallery-suggested) way
 2. Download the latest version from [Releases](https://github.com/tomy0000000/Coinc/releases) and double-click on `Coinc.alfredworkflow` to install
 3. You're all set, continue to [configure](#Configure)
