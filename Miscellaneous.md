@@ -16,6 +16,8 @@
 | Feathercoin (FTC) | FeatherCoin/Feathercoin     | [GitHub](https://github.com/FeatherCoin/Feathercoin)         |
 | VertCoin (VTC)    | vertcoin-project/VertDocs   | [GitHub](https://github.com/vertcoin-project/VertDocs)       |
 
+- Any source code unmentioned above is released under the [MIT license](https://github.com/tomy0000000/Coon/blob/master/LICENSE)
+
 ## Name Change
 
 This project is previously named "Coon" by an online business name generator without any background acknowledgment or concept of the literal meaning.
@@ -25,5 +27,3 @@ My thoughts are simple, "con-" for "conversion", a mistype of "coin", and the sa
 However, after the terrible, horrifying tragedy that happened recently, the name has been abandoned and changed since v1.3.0.
 
 My sincere apologies for any discomfort that might arise. #BlackLivesMattters🕊✌🏿
-
-- Any source code unmentioned above is released under the [MIT license](https://github.com/tomy0000000/Coon/blob/master/LICENSE)
